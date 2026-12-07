@@ -1,0 +1,83 @@
+# Supply Chain Delivery Analysis using Python (EDA)
+
+## Project Overview
+This project focuses on Exploratory Data Analysis (EDA) of a Supply Chain Delivery dataset using Python. The main objective is to analyze shipment performance, delivery status, freight costs, vendor performance, and product distribution to identify useful business insights.
+
+## Objectives
+- Analyze shipment distribution across countries.
+- Identify the most frequently used shipment modes.
+- Evaluate vendor performance based on order volume.
+- Analyze freight costs across countries and shipment modes.
+- Compare scheduled and actual delivery dates.
+- Identify on-time and late deliveries.
+- Explore product group quantities and order values.
+- Identify trends and relationships between numerical variables.
+
+## Dataset Information
+- **Dataset:** Supply Chain Delivery History Dataset
+- **Records:** Approximately 10,324
+- **Columns:** 33
+- **Data Source:** Supply Chain Delivery History dataset
+
+## Technologies Used
+- Python
+- Google Colab
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Plotly
+
+## Data Analysis Process
+
+1. **Data Loading:** Imported the dataset using Pandas.
+2. **Data Exploration:** Examined dataset shape, head, tail, information, and statistical summary.
+3. **Data Dictionary:** Identified column names, data types, missing values, and unique values.
+4. **Data Cleaning:** Handled missing values, duplicate records, and incorrect data types.
+5. **Data Visualization:** Created different charts to understand shipment and delivery patterns.
+6. **Correlation Analysis:** Examined relationships between numerical variables.
+7. **Business Insights:** Identified important trends and findings from the analysis.
+
+## Visualizations
+The project includes:
+- Shipment Mode Distribution
+- Quantity by Product Group
+- Top Vendors by Orders
+- Country-wise Shipment Count
+- Freight Cost Analysis
+- On-time vs Late Delivery
+- Monthly Delivered Orders
+- Order Value Analysis
+- Correlation Heatmap
+- Pair Plot
+- Additional shipment and delivery performance charts
+
+## Key Business Questions
+- Which countries receive the most shipments?
+- Which shipment mode is most commonly used?
+- Which vendors handle the highest number of orders?
+- Which countries have the highest freight costs?
+- Are deliveries completed on time?
+- Which product groups have the highest order quantities?
+- How do shipment methods relate to delivery performance?
+
+## Key Outcomes
+This analysis helps understand shipment patterns, delivery performance, freight expenses, and vendor activities. The findings can support better supply chain monitoring and operational decision-making.
+
+## Project Files
+- `SCMS_Supply_Chain_EDA_Complete.py` – Python analysis code
+- `cleaned_supply_chain_dataset.csv` – Cleaned dataset (generated during execution)
+- `supply_chain_data_dictionary.csv` – Data dictionary (generated during execution)
+- `Supply_Chain_EDA_Presentation.mp4` – Project video presentation (if uploaded or linked)
+
+## Video Presentation
+The project presentation explains the dataset, data cleaning, visualizations, business insights, and final conclusions.
+
+**Video Link:** Add your Google Drive video sharing link here.
+
+## Conclusion
+The project demonstrates how Python-based exploratory data analysis can be used to understand supply chain operations, identify delivery issues, evaluate freight costs, and generate meaningful business insights.
+
+---
+**Project Domain:** Data Analytics | Supply Chain Management  
+**Tools:** Python, Pandas, NumPy, Matplotlib, Seaborn, Plotly
